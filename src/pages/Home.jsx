@@ -40,7 +40,7 @@ const Home = () => {
                     <a href="/ping"><Heart className="h-6 w-6 text-pink" /><span className="text-pink">Send Ping</span></a>
                 </Button>
                 <Button variant="outline" className="h-20 flex-col space-y-2 border-pink/30 hover:bg-[#FF8A95]/10 bg-transparent" asChild>
-                    <a href="/voice"><svg className="h-6 w-6 text-pink" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 1v22" /><path d="M5 8v8a7 7 0 0 0 14 0V8" /></svg><span className="text-[#2C3E50]">Voice Note</span></a>
+                    <a href="/voice"><svg className="h-6 w-6 text-pink" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 1v22" /><path d="M5 8v8a7 7 0 0 0 14 0V8" /></svg><span className="text-pink">Voice Note</span></a>
                 </Button>
             </div>
 
